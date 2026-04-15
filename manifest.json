@@ -1,0 +1,10 @@
+{
+  "id": "english-flashcards",
+  "name": "English Flashcards SRS",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "Sistema de repetição espaçada (SM-2) para vocabulário em inglês",
+  "author": "Leonardo Brasil",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}
